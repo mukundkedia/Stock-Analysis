@@ -248,6 +248,45 @@ P/E = Share price / Earnings per share (trailing twelve months)
 
 Brokers are cyclical. Earnings peak in bull markets, so **P/E looks cheapest at the top of the cycle**, which is often the worst time to buy. Use average or "normalised" earnings across a cycle where possible.
 
+**Trailing vs forward P/E:**
+- **Trailing P/E** uses the last twelve months' actual profit (what most websites show).
+- **Forward P/E** uses next year's *expected* profit. For a fast grower it is much lower. Example: trailing P/E 52 with 40% expected profit growth → forward P/E ≈ 52 / 1.4 ≈ 37.
+- Analysts usually value brokers on forward earnings 1–2 years out (e.g. "22x FY28E EPS").
+
+#### Suggested P/E ranges for Indian brokers (trailing, unless stated)
+
+| Broker type | Cheap | Fair | Expensive | Notes |
+|---|---|---|---|---|
+| Full-service / diversified (Motilal Oswal, IIFL Capital, Anand Rathi, Geojit) | < 15x | 15–25x | > 30x | Pay more only if wealth / AMC is a large, growing share of profit |
+| Established discount broker (Angel One type, EPS growth ~15–25%) | < 18x | 18–28x | > 35x | Compare with its own 5-year average P/E |
+| High-growth discount leader (Groww type, EPS growth 30%+) | Forward < 22x | Forward 22–32x | Forward > 40x, or PEG > 2 | Judge on forward P/E and PEG; a trailing 50x+ only works if growth delivers |
+
+How these ranges were set (judgement anchored to data, not a rule):
+- **Angel One:** 5-year average trailing P/E ~21.7; forward P/E based on analyst estimates ~24 (Trendlyne, late 2026). Ten-year range swung from ~6x (FY21 earnings boom) to ~60x+ (weak-earnings years), which shows how cyclical earnings distort P/E.
+- **Motilal Oswal:** year-end trailing P/E of roughly 7–15x through FY20–FY25, ~20x at FY26 end (pocketful, Value Research).
+- **Analysts' target multiples for Groww:** Motilal Oswal ~22–28x FY28E EPS; Jefferies 33x Dec-2027E EPS — both framed as a discount to Robinhood (~40x).
+- **Peer median trailing P/E** for listed brokers around 25x (Value Research, Nov–Dec 2026).
+
+**Rules of thumb:**
+1. Buy cyclical brokers when trailing P/E is **at or below their 5-year average** *and* earnings are not at a cyclical peak.
+2. Use **PEG ≤ 1.5** as the comfort zone for high-growth brokers.
+3. A premium P/E is justified only by **higher growth + higher margins + lower F&O dependence**. If any of these weakens, expect the multiple to fall (de-rating), even if profits hold.
+4. Watch regulatory news: one SEBI circular can cut earnings estimates by 20–30% overnight, so a high-P/E broker has more room to fall.
+
+#### P/E snapshot — December 2026 (dated; refresh before use)
+
+| Company | Type | Trailing P/E (approx.) | Context |
+|---|---|---|---|
+| Groww (Billionbrains) | High-growth discount | ~50–70x (sites differ) | Near 52-week high; reached ~75–95x after its Mar-2026 results rally; analysts value it at ~22–33x 2027–28 earnings |
+| Angel One | Established discount | ~27–36x | Above its 5-year average (~22x); forward ~24x |
+| Motilal Oswal | Full-service / diversified | ~27x | Well above its historical 7–15x; re-rated on wealth/AMC growth |
+| Nuvama Wealth | Wealth-led full-service | ~28–30x | Wealth business commands a premium |
+| IIFL Capital | Full-service | ~18x | Cheapest of the larger listed brokers |
+| Anand Rathi Share & Stock Brokers | Full-service | ~21–28x | |
+| Choice International | Full-service, small | ~60–75x | Expensive vs peers |
+
+**Reading the snapshot (Dec 2026):** most listed brokers are trading **above their own long-term averages** after a strong 2026 rally, so the margin of safety is thinner. Groww's premium rests on continued 30%+ earnings growth.
+
 ### 7.2 PEG
 
 ```
@@ -365,6 +404,8 @@ Useful for brokers with large lending books or proprietary investments. Asset-li
 
 ## Sources
 
+- P/E history and snapshot: [Trendlyne — Angel One PE vs 5-year average](https://trendlyne.com/tools/buy-sell-zone/300864/ANGELONE/angel-one-ltd/); [Wisesheets — Angel One historical PE](https://www.wisesheets.io/pe-ratio/ANGELBRKG.NS); [Value Research — Motilal Oswal](https://www.valueresearchonline.com/stocks/43363/motilal-oswal-financial-services-ltd/) and [Angel One](https://www.valueresearchonline.com/stocks/45738/angel-one-ltd/); [Pocketful — Motilal Oswal PE trend](https://www.pocketful.in/stocks/motilal-oswal-financial-services-ltd/ratios/price-to-earnings-ratio); [Univest — Nuvama, IIFL Capital, Choice (Nov 2026)](https://univest.in/blogs/stock-broking-stocks-to-watch-in-2027-2); Groww/Anand Rathi peer pages on groww.in.
+- Analyst target multiples for Groww: [MOFSL (Business Today, Jan 2026)](https://www.businesstoday.in/markets/stocks/story/groww-shares-buy-billionbrains-garage-ventures-for-19-upside-says-mofsl-509548-2026-01-06); [Jefferies (Business Today, Dec 2025)](https://www.businesstoday.in/markets/stocks/story/groww-indias-answer-to-robinhood-jefferies-initiates-stock-coverage-with-buy-507429-2025-12-19).
 - ICRA, [Securities Broking Industry — December 2025](https://www.icra.in/Rating/DownloadResearchSummaryReport?id=6716): PAT/NOI 36% (FY25) vs 34% 5-year average; ~500 bps margin contraction in H1 FY26; ~10% NOI growth expected in FY27; MTF book ₹1.16 lakh crore; options contracts trend.
 - ICRA, [Securities Broking Industry — December 2024](https://www.icra.in/Rating/DownloadResearchSummaryReport?id=6088): FY24 PAT/NOI 46% (5-year average 39%), ROE 29%.
 - ICRA, [Securities Broking Industry — October 2024](https://www.icra.in/Rating/DownloadResearchSpecialCommentReport?id=5964): ~30% F&O volume dip possible; ~25% F&O price hike needed to offset; diversified brokers earn 10–20% from F&O.
